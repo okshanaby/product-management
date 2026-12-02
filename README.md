@@ -5,7 +5,7 @@ My notes and worked exercises from the [**Complete Intro to Product Management**
 It covers what a product manager actually does and the day-to-day skills behind the role: managing stakeholders, communicating and writing clearly, running meetings, choosing metrics, writing product specs, and planning and prioritizing a roadmap.
 
 - 📚 **Course:** https://master.dev/courses/product-management/
-- 📝 **Official course notes:** https://pm.holt.courses/lessons/welcome/introduction
+- 📝 **Official course notes:** https://pm.holt.courses/
 - 👤 **My learning profile:** https://master.dev/u/okshanaby/
 - ✅ **Status:** course completed
 
